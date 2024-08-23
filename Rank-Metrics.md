@@ -1,15 +1,13 @@
-### Rank Metrics
-
 The rank metrics calculator computes performance metrics for systems that provide ranked results, such as search engines or recommendation systems. These metrics are based on the comparison between the provided ranked results and the ground truth data.
 
-#### Input
+## Input
 
 1. **Ranked Results**: A list of sorted lists, where each list represents the ranked results for one query or item (with the most relevant items first).
 2. **Ground Truth**: A set of items representing the correct or ideal results for the given queries or items.
 3. **String Provider Function**: A function that converts the ranked results and ground truth elements into string representations for comparison purposes.
 4. **Relevance-Based Input (optional)**: Contains relevance scores associated with each ranked result. This input is used for relevance-based calculations, allowing the ranking system to incorporate degrees of relevance.
 
-#### Supported Metrics
+## Supported Metrics
 
 The rank metrics calculator computes the following key metrics:
 
