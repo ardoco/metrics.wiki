@@ -1,8 +1,6 @@
-### Usage via REST API
-
 The metrics calculator provides a REST API that allows users to calculate classification and rank metrics by sending requests with their data. The API is built using Spring Boot and offers endpoints for both **classification** and **rank** metrics, as well as aggregation features.
 
-#### Base URL
+## Base URL
 
 By default, the API runs on port **8080**, and all endpoints are accessible under the base URL:
 
@@ -10,7 +8,7 @@ By default, the API runs on port **8080**, and all endpoints are accessible unde
 http://localhost:8080/api
 ```
 
-### API Documentation via Swagger
+## API Documentation via Swagger
 
 The REST API provides a **Swagger UI** that allows you to easily explore and test the API endpoints. Swagger generates interactive API documentation and can be accessed from a web browser.
 
