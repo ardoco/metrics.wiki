@@ -15,7 +15,7 @@ This section provides detailed information about how to calculate **classificati
 
 The rank metrics module helps you calculate metrics for ranked results, such as **Mean Average Precision (MAP)**, **LAG**, and **AUC**. These metrics are useful for evaluating ranking systems, search engines, or recommendation systems.
 
-[Read more about Rank Metrics](#rank-metrics)
+[Read more about Rank Metrics](Rank-Metrics)
 
 
 
@@ -23,8 +23,7 @@ The rank metrics module helps you calculate metrics for ranked results, such as 
 
 Aggregation allows you to compute an overall metric from multiple classification or ranking tasks. This can be useful when you want to combine results from several tasks to get a single evaluation score.
 
-[Read more about Aggregation of Metrics](#aggregation-of-metrics)
-
+[Read more about Aggregation of Metrics](Aggregation-of-Metrics)
 
 
 ## 4. Usage
@@ -33,7 +32,7 @@ Aggregation allows you to compute an overall metric from multiple classification
 
 The **ArDoCo Metrics Calculator** can be integrated into your project as a library. This section provides instructions for adding the project as a Maven dependency and examples of how to calculate metrics programmatically.
 
-[Read more about Usage via Library](#usage-via-library)
+[Read more about Usage via Library](Usage-Via-Library)
 
 
 
@@ -41,7 +40,7 @@ The **ArDoCo Metrics Calculator** can be integrated into your project as a libra
 
 The project offers a REST API for calculating metrics. You can send HTTP requests to the API to compute both classification and rank metrics, as well as aggregate results across tasks. Swagger documentation is provided for easy testing and interaction.
 
-[Read more about Usage via REST API](#usage-via-rest-api)
+[Read more about Usage via REST API](Usage-Via-REST-API)
 
 
 
@@ -49,4 +48,4 @@ The project offers a REST API for calculating metrics. You can send HTTP request
 
 For users who prefer using a command-line interface, the project offers CLI commands for calculating and aggregating metrics. This section provides detailed instructions and examples on how to use the CLI for different tasks.
 
-[Read more about Usage via CLI](#usage-via-cli)
+[Read more about Usage via CLI](Usage-Via-CLI)
