@@ -1,9 +1,6 @@
-# ArDoCo Metrics Calculator
-
 Welcome to the **ArDoCo Metrics Calculator** project! This tool provides functionality to calculate and aggregate **classification** and **rank metrics** for various machine learning and ranking tasks.
 
 This Wiki contains all the necessary information to use the **ArDoCo Metrics Calculator** via multiple interfaces, including a library, REST API, and command-line interface (CLI).
-
 
 
 ## Table of Contents
