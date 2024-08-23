@@ -3,25 +3,11 @@ Welcome to the **ArDoCo Metrics Calculator** project! This tool provides functio
 This Wiki contains all the necessary information to use the **ArDoCo Metrics Calculator** via multiple interfaces, including a library, REST API, and command-line interface (CLI).
 
 
-## Table of Contents
-
-- [ArDoCo Metrics Calculator](#ardoco-metrics-calculator)
-  - [Table of Contents](#table-of-contents)
-  - [1. Classification Metrics](#1-classification-metrics)
-  - [2. Rank Metrics](#2-rank-metrics)
-  - [3. Aggregation of Metrics](#3-aggregation-of-metrics)
-  - [4. Usage](#4-usage)
-    - [4.1 Usage via Library](#41-usage-via-library)
-    - [4.2 Usage via REST API](#42-usage-via-rest-api)
-    - [4.3 Usage via CLI](#43-usage-via-cli)
-
-
-
 ## 1. Classification Metrics
 
 This section provides detailed information about how to calculate **classification metrics** such as precision, recall, F1-score, and more. The classification metrics are essential for evaluating the performance of classification models by comparing the predicted results with the ground truth.
 
-[Read more about Classification Metrics](#classification-metrics)
+[Read more about Classification Metrics](../Classification-Metrics)
 
 
 
