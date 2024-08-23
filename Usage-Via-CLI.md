@@ -1,8 +1,6 @@
-### Usage via CLI
-
 The metrics calculator provides a command-line interface (CLI) that allows users to calculate both classification and rank metrics, as well as aggregate the results from multiple inputs.
 
-#### Running the CLI
+## Running the CLI
 
 To run the CLI, use the following command:
 
@@ -12,9 +10,9 @@ java -jar metrics-cli.jar <command> [options]
 
 Each command has specific options and input files required to perform the desired calculation.
 
-### Commands
+## Commands
 
-#### 1. **Classification Metrics Command**
+### 1. **Classification Metrics Command**
 
 This command calculates classification metrics for a single classification task.
 
@@ -38,7 +36,7 @@ java -jar metrics-cli.jar classification -c classified.txt -g ground_truth.txt -
 
 This command reads the classification and ground truth data, computes metrics like precision, recall, F1-score, and saves the result to `result.json` if specified.
 
-#### 2. **Rank Metrics Command**
+### 2. **Rank Metrics Command**
 
 This command calculates rank metrics such as Mean Average Precision (MAP), LAG, and AUC for ranking tasks.
 
@@ -63,7 +61,7 @@ java -jar metrics-cli.jar rank -r ranked_results/ -g ground_truth.txt -rrl relev
 
 This command computes the rank metrics based on the provided ranked results, ground truth, and optional relevance scores, and saves the output if specified.
 
-#### 3. **Aggregation of Classification Metrics**
+### 3. **Aggregation of Classification Metrics**
 
 This command aggregates multiple classification results into one, calculating an overall precision, recall, and F1-score.
 
@@ -83,7 +81,7 @@ java -jar metrics-cli.jar aggCl -d classifiedDir/ -o aggregated_result.json
 
 This command aggregates classification results from multiple files and calculates the average performance.
 
-#### 4. **Aggregation of Rank Metrics**
+### 4. **Aggregation of Rank Metrics**
 
 This command aggregates multiple rank metrics, calculating the average performance across multiple ranking tasks.
 
