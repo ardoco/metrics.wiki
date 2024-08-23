@@ -1,8 +1,6 @@
-### Usage via Library
-
 The project can be integrated into your own system as a library to calculate both classification and rank metrics. Follow the steps below to use the metrics calculator within your code.
 
-#### 1. Adding the Dependency
+## 1. Adding the Dependency
 
 To use this project as a Maven dependency, you need to include the following dependency in your `pom.xml` file:
 
@@ -16,7 +14,7 @@ To use this project as a Maven dependency, you need to include the following dep
 
 Make sure to replace `${revision}` with the appropriate version number of the library. You can find the version from the repository or Maven Central.
 
-#### Optional: Snapshot Repository
+### Optional: Snapshot Repository
 
 If you are using a snapshot version of the library (like `0.1.1-SNAPSHOT`), you will need to include the **snapshot repository** configuration in your `pom.xml` file. This enables Maven to fetch the latest snapshot build:
 
@@ -32,11 +30,11 @@ If you are using a snapshot version of the library (like `0.1.1-SNAPSHOT`), you 
 </repositories>
 ```
 
-#### 2. Importing the Metrics Calculator
+## 2. Importing the Metrics Calculator
 
 Once the library is included, you can import and use the **ClassificationMetricsCalculator** and **RankMetricsCalculator** in your project.
 
-##### Example for Classification Metrics:
+### Example for Classification Metrics:
 
 ```kotlin
 import edu.kit.kastel.mcse.ardoco.metrics.ClassificationMetricsCalculator
@@ -58,7 +56,7 @@ fun main() {
 }
 ```
 
-##### Example for Rank Metrics:
+### Example for Rank Metrics:
 
 ```kotlin
 import edu.kit.kastel.mcse.ardoco.metrics.RankMetricsCalculator
@@ -83,17 +81,17 @@ fun main() {
 }
 ```
 
-#### 3. Customizing the Calculations
+## 3. Customizing the Calculations
 
 Both calculators (classification and rank metrics) provide customizable inputs like:
 - **String Provider**: Allows you to specify how the elements in your classification or ranking are converted to strings.
 - **Relevance-Based Input (optional for rank metrics)**: Allows you to input additional relevance scores if needed for calculating metrics like AUC.
 
-###### Example for Using `RelevanceBasedInput` with Rank Metrics
+### Example for Using `RelevanceBasedInput` with Rank Metrics
 
 The **`RelevanceBasedInput`** class allows you to pass additional relevance scores for ranked results when calculating rank metrics like **AUC**. This relevance-based information gives more context to the ranking system, allowing it to factor in how relevant each item is.
 
-###### Code Example:
+#### Code Example:
 
 ```kotlin
 import edu.kit.kastel.mcse.ardoco.metrics.RankMetricsCalculator
@@ -136,7 +134,7 @@ fun main() {
 }
 ```
 
-###### Explanation:
+#### Explanation:
 1. **Ranked Results**: A list of lists where each list represents ranked items for a query.
    - Query 1: $ ["A", "B", "C"] $
    - Query 2: $ ["D", "A", "B"] $
@@ -149,10 +147,10 @@ fun main() {
 
 4. **Relevance-Based Input**: This structure provides the calculator with the relevance scores and indicates that higher values represent more relevance (i.e., `biggerIsMoreSimilar = true`).
 
-###### Customization:
+#### Customization:
 - You can modify the `doubleProvider` function to convert any complex structure (such as custom objects) into a numeric relevance score.
 - The `biggerIsMoreSimilar` flag can be set to `false` if lower values indicate more relevance (e.g., in a ranking where 1st place is more relevant than 10th place).
 
-#### 4. Aggregation of Results
+## 4. Aggregation of Results
 
 To aggregate multiple classification or ranking results, you can utilize the respective aggregation methods provided by the library. For more details, refer to the [Aggregation](#aggregation-of-metrics) section.
