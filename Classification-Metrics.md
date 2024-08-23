@@ -1,8 +1,6 @@
-### Classification Metrics
-
 The classification metrics calculator is responsible for computing various classification performance metrics based on input classifications and ground truth data.
 
-#### Input
+## Input
 
 1. **Classification**: A set of classified elements.
 2. **Ground Truth**: A set representing the actual classification labels for comparison.
@@ -11,7 +9,7 @@ The classification metrics calculator is responsible for computing various class
 
 :warning: Classification result entries have to match entries in the ground truth (equals) 
 
-#### Supported Metrics
+## Supported Metrics
 
 The system calculates a variety of standard classification metrics:
 
