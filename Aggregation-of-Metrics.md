@@ -1,8 +1,6 @@
-### Aggregation of Metrics
-
 In addition to calculating individual metrics for classification and ranking tasks, the system supports the **aggregation** of results across multiple classifications or rank-based results. Aggregation methods allow users to compute overall metrics that represent the combined performance of several tasks.
 
-#### Aggregation Types
+## Aggregation Types
 
 The following **Aggregation Types** are supported for both classification and rank metrics:
 
@@ -15,7 +13,7 @@ The following **Aggregation Types** are supported for both classification and ra
 3. **Weighted Average**: In this method, the average is computed with weights, typically proportional to the number of instances in each class or query.
    - **Use Case**: Useful when certain classes or queries are more important and should contribute more to the overall metrics.
 
-#### Aggregation for Classification Metrics
+## Aggregation for Classification Metrics
 
 The **AggregatedClassificationResult** class aggregates results from multiple classification tasks. It combines metrics like precision, recall, and F1-score across multiple classification results and calculates an overall score using one of the aggregation methods mentioned above.
 
@@ -32,7 +30,7 @@ Key Metrics Aggregated:
 **Example:**
 If you perform multiple classification tasks and want a single precision or recall score, the **macro average** would treat each classification equally, while the **weighted average** would account for the number of instances in each task.
 
-#### Aggregation for Rank Metrics
+## Aggregation for Rank Metrics
 
 The **AggregatedRankMetricsResult** class aggregates results from multiple ranking tasks. It computes an overall **Mean Average Precision (MAP)**, **LAG**, and **AUC** by combining the results of each individual rank task.
 
