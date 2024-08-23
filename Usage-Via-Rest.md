@@ -22,9 +22,9 @@ Through Swagger, you can:
 - See detailed descriptions of the request and response formats.
 - Test API calls directly from the browser.
 
-### Endpoints
+## Endpoints
 
-#### 1. Classification Metrics
+### 1. Classification Metrics
 
 You can calculate classification metrics by sending data to the classification API. 
 
@@ -72,7 +72,7 @@ POST /classification-metrics
 }
 ```
 
-##### Aggregation of Classification Metrics
+#### Aggregation of Classification Metrics
 
 You can also aggregate multiple classification results into one by sending the following request:
 
@@ -144,7 +144,7 @@ POST /classification-metrics/average
 }
 ```
 
-#### 2. Rank Metrics
+### 2. Rank Metrics
 
 To calculate rank metrics, send your ranked results and ground truth to the rank metrics API.
 
@@ -178,7 +178,7 @@ POST /rank-metrics
 }
 ```
 
-##### Aggregation of Rank Metrics
+#### Aggregation of Rank Metrics
 
 You can also aggregate multiple rank metrics using the following endpoint:
 
