@@ -153,4 +153,4 @@ fun main() {
 
 ## 4. Aggregation of Results
 
-To aggregate multiple classification or ranking results, you can utilize the respective aggregation methods provided by the library. For more details, refer to the [Aggregation](#aggregation-of-metrics) section.
+To aggregate multiple classification or ranking results, you can utilize the respective aggregation methods provided by the library. For more details, refer to the [Aggregation](Aggregation-of-Metrics) section.
