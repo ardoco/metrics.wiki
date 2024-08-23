@@ -7,7 +7,7 @@ This Wiki contains all the necessary information to use the **ArDoCo Metrics Cal
 
 This section provides detailed information about how to calculate **classification metrics** such as precision, recall, F1-score, and more. The classification metrics are essential for evaluating the performance of classification models by comparing the predicted results with the ground truth.
 
-[Read more about Classification Metrics](../Classification-Metrics)
+[Read more about Classification Metrics](Classification-Metrics)
 
 
 
